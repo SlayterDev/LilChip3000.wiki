@@ -26,4 +26,5 @@ The stack holds 256 32bit integers.
 | LOG | **Log:** Log the specified register to the console. | `LOG reg` | `LOG A` |
 | PUTC | **Put Character:** Print the ascii value of the given register to the console. | `PUTC reg` | `PUTC A` |
 | JMP | **Jump:** Jump to the specified address in the program. Currently must be hard coded. Labels will be implemented soon. | `JMP addr` | `JMP 25` |
+| JNZ | **Jump if not zero:** Jump to the specified address in the program if the specified register is not zero. Currently must be hard coded. Labels will be implemented soon. | `JNZ reg addr` | `JNZ A 25` |
 | HLT | **Halt:** Terminate the program. | `HLT` | `HLT` |
