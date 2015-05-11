@@ -18,15 +18,19 @@ The stack holds 256 32bit integers.
 | PSH | **Push:** Push an integer onto the stack. | `PSH val` | `PSH 5` |
 | PSHR | **Push Register:** Push the value of the specified register onto the stack. | `PSHR reg` | `PSHR A` |
 | ADD | **Add:** Pop the top two items from the stack, add them, then push the result to the stack. | `ADD` | `ADD` |
+| ADDI | **Add Immediate:** Add the specified value to the specified register. | `ADDI reg val` | `ADD A 5` |
 | SUB | **Subtract:** Pop the top two items from the stack, subtract the second item from the top item, then push the result to the stack. | `SUB` | `SUB` |
+| SUBI | **Subtract Immediate:** Subtract the specified value from the specified register. | `SUBI reg val` | `SUBI A 5` |
 | POP | **Pop:** Pop the top item from the stack and log it to the console. | `POP` | `POP` |
 | POPR | **Pop Register:** Pop the top item from the stack and store it in the specified register. | `POPR reg` | `POPR A` |
 | SET | **Set:** Set a register to the given integer value. | `SET reg val` | `SET A 10` |
 | MOV | **Move:** Move the value from the source register into the destination register | `MOV destination source` | `MOV B A` |
 | LOG | **Log:** Log the specified register to the console. | `LOG reg` | `LOG A` |
 | PUTC | **Put Character:** Print the ascii value of the given register to the console. | `PUTC reg` | `PUTC A` |
-| JMP | **Jump:** Jump to the specified address in the program. | `JMP addr` | `JMP 25` |
+| PUTD | **Put Decimal:** Print the decimal value of the given register to the console. | `PUTD reg` | `PUTD A` |
+| JMP | **Jump:** Jump to the specified address in the program. | `JMP addr` | `JMP Loop` |
 | JNZ | **Jump if not zero:** Jump to the specified address in the program if the specified register is not zero. | `JNZ reg addr` | `JNZ A 25` |
+| JLT | **Jump if less than:** Jump to the specified address in the program if the first register is less than the second register. | `JNZ reg reg addr` | `JNZ A B Loop` |
 | HLT | **Halt:** Terminate the program. | `HLT` | `HLT` |
 
 #### Syntax Notes
