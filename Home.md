@@ -25,6 +25,25 @@ The stack holds 256 32bit integers.
 | MOV | **Move:** Move the value from the source register into the destination register | `MOV destination source` | `MOV B A` |
 | LOG | **Log:** Log the specified register to the console. | `LOG reg` | `LOG A` |
 | PUTC | **Put Character:** Print the ascii value of the given register to the console. | `PUTC reg` | `PUTC A` |
-| JMP | **Jump:** Jump to the specified address in the program. Currently must be hard coded. Labels will be implemented soon. | `JMP addr` | `JMP 25` |
-| JNZ | **Jump if not zero:** Jump to the specified address in the program if the specified register is not zero. Currently must be hard coded. Labels will be implemented soon. | `JNZ reg addr` | `JNZ A 25` |
+| JMP | **Jump:** Jump to the specified address in the program. | `JMP addr` | `JMP 25` |
+| JNZ | **Jump if not zero:** Jump to the specified address in the program if the specified register is not zero. | `JNZ reg addr` | `JNZ A 25` |
 | HLT | **Halt:** Terminate the program. | `HLT` | `HLT` |
+
+#### Syntax Notes
+###### Comments
+Everything following a `;` will be considered a comment and ignored by the compiler
+
+**Example**
+
+    PSH 5 ; This is a comment
+
+###### Branching & Labels
+You can use labels to separate parts of your code and for jumping to other parts of code. A label must be inline with the first line of code with the section.
+
+**Example**
+
+    Loop: PSHR A     ; Define the loop label
+          PSHR B
+          SUB
+          POPR A
+          JNZ A Loop ; Jump back to Loop if A is not zero
