@@ -16,10 +16,12 @@ The stack holds 256 32bit integers.
 | Instruction | Description | Usage | Example |
 | ----------- | ----------- | ----- | ------- |
 | PSH | **Push:** Push an integer onto the stack. | `PSH val` | `PSH 5` |
+| PSHR | **Push Register:** Push the value of the specified register onto the stack. | `PSHR reg` | `PSHR A` |
 | ADD | **Add:** Pop the top two items from the stack, add them, then print and push the result to the stack. | `ADD` | `ADD` |
 | POP | **Pop:** Pop the top item from the stack and log it to the console. | `POP` | `POP` |
 | SET | **Set:** Set a register to the given integer value. | `SET reg val` | `SET A 10` |
 | MOV | **Move:** Move the value from the source register into the destination register | `MOV destination source` | `MOV B A` |
 | LOG | **Log:** Log the specified register to the console. | `LOG reg` | `LOG A` |
+| PUTC | **Put Character:** Print the ascii value of the given register to the console. | `PUTC reg` | `PUTC A` |
 | JMP | **Jump:** Jump to the specified address in the program. Currently must be hard coded. Labels will be implemented soon. | `JMP addr` | `JMP 25` |
 | HLT | **Halt:** Terminate the program. | `HLT` | `HLT` |
