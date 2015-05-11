@@ -20,4 +20,5 @@ The stack holds 256 32bit integers.
 | SET | **Set:** Set a register to the given integer value. | `SET reg val` | `SET A 10` |
 | MOV | **Move:** Move the value from the source register into the destination register | `MOV destination source` | `MOV B A` |
 | LOG | **Log:** Log the specified register to the console. | `LOG reg` | `LOG A` |
+| JMP | **Jump:** Jump to the specified address in the program. Currently must be hard coded. Labels will be implemented soon. | `JMP addr` | `JMP 25` |
 | HLT | **Halt:** Terminate the program. | `HLT` | `HLT` |
