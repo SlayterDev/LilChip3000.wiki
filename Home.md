@@ -17,6 +17,7 @@ The stack holds 256 32bit integers.
 | ----------- | ----------- | ----- | ------- |
 | PSH | **Push:** Push an integer onto the stack. | `PSH val` | `PSH 5` |
 | ADD | **Add:** Pop the top two items from the stack, add them, then print and push the result to the stack. | `ADD` | `ADD` |
+| POP | **Pop:** Pop the top item from the stack and log it to the console. | `POP` | `POP` |
 | SET | **Set:** Set a register to the given integer value. | `SET reg val` | `SET A 10` |
 | MOV | **Move:** Move the value from the source register into the destination register | `MOV destination source` | `MOV B A` |
 | LOG | **Log:** Log the specified register to the console. | `LOG reg` | `LOG A` |
