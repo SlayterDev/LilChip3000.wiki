@@ -1,0 +1,23 @@
+Welcome to the LilChip3000 wiki!
+
+#### Registers
+The LilChip3000 has 8 registers:
+
+| Resgister | Purpose |
+| --------- | ------- |
+| A - F | **General Purpose** Can hold any 32bit integer value. |
+| IP | **Instruction pointer** Holds the address of the current instruction. |
+| SP | **Stack pointer** Holds the address of the top of the stack. |
+
+#### Stack
+The stack holds 256 32bit integers.
+
+#### Instruction Set
+| Instruction | Description | Usage | Example |
+| ----------- | ----------- | ----- | ------- |
+| PSH | **Push:** Push an integer onto the stack. | `PSH val` | `PSH 5` |
+| ADD | **Add:** Pop the top two items from the stack, add them, <br>then print and push the result to the stack. | `ADD` | `ADD` |
+| SET | **Set:** Set a register to the given integer value. | `SET reg val` | `SET A 10` |
+| MOV | **Move:** Move the value from the source register into the <br>destination register | `MOV destination source` | `MOV B A` |
+| LOG | **Log:** Log the specified register to the console. | `LOG reg` | `LOG A` |
+| HLT | **Halt:** Terminate the program. | `HLT` | `HLT` |
