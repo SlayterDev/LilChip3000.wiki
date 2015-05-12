@@ -30,7 +30,9 @@ The stack holds 256 32bit integers.
 | PUTD | **Put Decimal:** Print the decimal value of the given register to the console. | `PUTD reg` | `PUTD A` |
 | JMP | **Jump:** Jump to the specified address in the program. | `JMP addr` | `JMP Loop` |
 | JNZ | **Jump if not zero:** Jump to the specified address in the program if the specified register is not zero. | `JNZ reg addr` | `JNZ A 25` |
-| JLT | **Jump if less than:** Jump to the specified address in the program if the first register is less than the second register. | `JNZ reg reg addr` | `JNZ A B Loop` |
+| JLT | **Jump if less than:** Jump to the specified address in the program if the first register is less than the second register. | `JLT reg reg addr` | `JLT A B Loop` |
+| JGT | **Jump if greater than:** Jump to the specified address in the program if the first register is greater than the second register. | `JGT reg reg addr` | `JGT A B Loop` |
+| JRE | **Jump if equal:** Jump to the specified address in the program if the first register is equal to the second register. | `JRE reg reg addr` | `JRE A B Loop` |
 | HLT | **Halt:** Terminate the program. | `HLT` | `HLT` |
 
 #### Syntax Notes
