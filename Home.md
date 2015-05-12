@@ -1,13 +1,14 @@
 Welcome to the LilChip3000 wiki!
 
 #### Registers
-The LilChip3000 has 8 registers:
+The LilChip3000 has 9 registers:
 
 | Resgister | Purpose |
 | --------- | ------- |
 | A - F | **General Purpose** Can hold any 32bit integer value. |
-| IP | **Instruction pointer** Holds the address of the current instruction. |
-| SP | **Stack pointer** Holds the address of the top of the stack. |
+| IP | **Instruction Pointer** Holds the address of the current instruction. |
+| SP | **Stack Pointer** Holds the address of the top of the stack. |
+| LR | **Link Register** Holds the return address to return to after a jump instruction. |
 
 #### Stack
 The stack holds 256 32bit integers.
@@ -55,3 +56,21 @@ You can use labels to separate parts of your code and for jumping to other parts
           SUB
           POPR A
           JNZ A Loop ; Jump back to Loop if A is not zero
+
+###### Jumping
+Whenever a jump is made (specifically by using `JMP`, `JNZ`, `JLT`, `JGT`, or `JRE`), the `lr` (link register) is set to the address of the instruction immediately following the jump. You can use this to return from a section of code to where the code was previously executing. This becomes useful to create function type behavior in your code.
+
+**Example**
+
+    SET A 10   ; Set A to 10
+    SET B 20   ; Set B to 20
+    JMP MyFunc ; Call the function
+    PUTD A     ; Print the result
+    HLT        ; Exit the program
+
+    MyFunc:       ; Define the Label/Function
+        PSHR A    ; Push A
+        PSHR B    ; Push B
+        ADD       ; Add them
+        POPR A    ; Pop the result into A
+        MOV IP LR ; Return from the function
