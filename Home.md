@@ -1,5 +1,9 @@
 Welcome to the LilChip3000 wiki!
 
+| Contents |
+| -------- |
+| [Registers](#Registers) |
+
 #### Registers
 The LilChip3000 has 9 registers:
 
