@@ -46,7 +46,7 @@ Everything following a `;` will be considered a comment and ignored by the compi
     PSH 5 ; This is a comment
 
 ###### Branching & Labels
-You can use labels to separate parts of your code and for jumping to other parts of code. A label must be inline with the first line of code with the section.
+You can use labels to separate parts of your code and for jumping to other parts of code.
 
 **Example**
 
