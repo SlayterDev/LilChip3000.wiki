@@ -2,8 +2,13 @@ Welcome to the LilChip3000 wiki!
 
 | Contents |
 | -------- |
-| [Registers](#Registers) |
-| [Instruction Set](#Instruction-Set) |
+| [Registers](https://github.com/SlayterDev/LilChip3000/wiki#registers) |
+| [Stack](https://github.com/SlayterDev/LilChip3000/wiki#stack) |
+| [Instruction Set](https://github.com/SlayterDev/LilChip3000/wiki#instruction-set) |
+| [Syntax Notes](https://github.com/SlayterDev/LilChip3000/wiki#syntax-notes) |
+| [Comments](https://github.com/SlayterDev/LilChip3000/wiki#comments) |
+| [Labels](https://github.com/SlayterDev/LilChip3000/wiki#branching--labels) |
+| [Jumping](https://github.com/SlayterDev/LilChip3000/wiki#jumping) |
 
 #### Registers
 The LilChip3000 has 9 registers:
