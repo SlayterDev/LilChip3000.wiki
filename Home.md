@@ -3,7 +3,7 @@ Welcome to the LilChip3000 wiki!
 | Contents |
 | -------- |
 | [Registers](#Registers) |
-| [Instruction Set](#Instruction_Set) |
+| [Instruction Set](#Instruction-Set) |
 
 #### Registers
 The LilChip3000 has 9 registers:
