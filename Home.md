@@ -36,7 +36,7 @@ The stack holds 256 32bit integers.
 | HLT | **Halt:** Terminate the program. | `HLT` | `HLT` |
 
 #### Syntax Notes
-The instruction set is not case sensitive. However, labels are case sensitive.
+The instruction set is not case sensitive.
 
 ###### Comments
 Everything following a `;` will be considered a comment and ignored by the compiler
