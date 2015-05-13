@@ -10,7 +10,7 @@ Want code? See [sample programs](https://github.com/SlayterDev/LilChip3000/wiki/
 | [Comments](https://github.com/SlayterDev/LilChip3000/wiki#comments) |
 | [Branching & Labels](https://github.com/SlayterDev/LilChip3000/wiki#branching--labels) |
 | [Jumping](https://github.com/SlayterDev/LilChip3000/wiki#jumping) |
-| [Jumping](https://github.com/SlayterDev/LilChip3000/wiki#data-section) |
+| [Data Section](https://github.com/SlayterDev/LilChip3000/wiki#data-section) |
 | [Instruction Set](https://github.com/SlayterDev/LilChip3000/wiki#instruction-set) |
 
 #### Registers
