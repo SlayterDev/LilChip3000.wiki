@@ -1,5 +1,5 @@
 #### Hello World
-This program pushes ascii character values to the stack to spell "Hello, World!". It then uses a small loop to pop these values into the `A` register and print them to the console using the `PUTC` instruction.
+This program pushes [ascii](http://asciitable.com) character values to the stack to spell "Hello, World!". It then uses a small loop to pop these values into the `A` register and print them to the console using the `PUTC` instruction.
 
 **Code**
 
