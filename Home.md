@@ -13,11 +13,12 @@ Want code? See [sample programs](https://github.com/SlayterDev/LilChip3000/wiki/
 | [Jumping](https://github.com/SlayterDev/LilChip3000/wiki#jumping) |
 
 #### Registers
-The LilChip3000 has 9 registers:
+The LilChip3000 has 12 registers:
 
 | Resgister | Purpose |
 | --------- | ------- |
 | A - F | **General Purpose** Can hold any 32bit integer value. |
+| S0 - S2 | **Scratch Registers** Can hold any 32bit integer value. These get cleared when any jump instruction is made. |
 | IP | **Instruction Pointer** Holds the address of the current instruction. |
 | SP | **Stack Pointer** Holds the address of the top of the stack. |
 | LR | **Link Register** Holds the return address to return to after a jump instruction. |
