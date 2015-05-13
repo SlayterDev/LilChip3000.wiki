@@ -1,5 +1,7 @@
 Welcome to the LilChip3000 wiki!
 
+Want code? See [sample programs](https://github.com/SlayterDev/LilChip3000/wiki/Sample-Programs)
+
 | Contents |
 | -------- |
 | [Registers](https://github.com/SlayterDev/LilChip3000/wiki#registers) |
