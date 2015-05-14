@@ -71,7 +71,7 @@ The LilChip3000 allows for 100 data entries of strings and integer arrays declar
 
 **Declaring Data**
 
-If you choose to have a data section in your program, it must be declared at the top of your file before any comments or code. The section must start with 4 "equal signs" (ex `====`) and end with 4 more. You must only have one data entry per line in the format of `type name value`. Types may be int or string. Integer arrays must be surrounded in curly braces (`{ }`) unless you are defining a single integer.
+If you choose to have a data section in your program, it must be declared at the top of your file before any comments or code. The section must start with at least 4 "equal signs" (ex `====`) and end with at least 4 more on their own line. You must only have one data entry per line in the format of `type name value`. Types may be int or string. Integer arrays must be surrounded in curly braces (`{ }`) unless you are defining a single integer.
 
 Data item names must be unique. They cannot be the same as a label that you have declared in the program. Data item names are also non case sensitive.
 
