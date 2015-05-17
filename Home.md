@@ -78,7 +78,7 @@ Data item names must be unique. They cannot be the same as a label that you have
 **Example**
 
     ====
-    string helloStr "Hello, World!"
+    string helloStr "Hello, World!\n"
     int myArray {1, 2, 3, 4, 5}
     int life 42
     ====
