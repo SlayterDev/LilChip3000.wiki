@@ -103,10 +103,16 @@ As of this writing, only two instructions support the use of data items (`LDA` a
 | ADDI | **Add Immediate:** Add the specified value to the specified register. | `ADDI reg val` | `ADD A 5` |
 | SUB | **Subtract:** Pop the top two items from the stack, subtract the second item from the top item, then push the result to the stack. | `SUB` | `SUB` |
 | SUBI | **Subtract Immediate:** Subtract the specified value from the specified register. | `SUBI reg val` | `SUBI A 5` |
+| MUL | **Multiply:** Pop the top two items from the stack, multiply them, then push the result to the stack. | `MUL` | `MUL` |
+| MULI | **Multiply Immediate:** Multiply the specified register by the specified value. | `MULI reg val` | `MULI A 5` |
+| DIV | **Divide:** Pop the top two items from the stack, divide them, then push the result to the stack. | `DIV` | `DIV` |
+| DIVI | **Divide Immediate:** Divide the specified register by the specified value. | `DIVI reg val` | `DIVI A 5` |
 | POP | **Pop:** Pop the top item from the stack and log it to the console. | `POP` | `POP` |
 | POPR | **Pop Register:** Pop the top item from the stack and store it in the specified register. | `POPR reg` | `POPR A` |
 | SET | **Set:** Set a register to the given integer value. | `SET reg val` | `SET A 10` |
 | MOV | **Move:** Move the value from the source register into the destination register | `MOV destination source` | `MOV B A` |
+| SRL | **Shift Register Left:** Shift the specified register left by the specified number of bits. | `SRL reg val` | `SRL A 2` |
+| SRR | **Shift Register Right:** Shift the specified register right by the specified number of bits. | `SRR reg val` | `SRR A 2` |
 | LOG | **Log:** Log the specified register to the console. | `LOG reg` | `LOG A` |
 | PUTC | **Put Character:** Print the ascii value of the given register to the console. | `PUTC reg` | `PUTC A` |
 | PUTD | **Put Decimal:** Print the decimal value of the given register to the console. | `PUTD reg` | `PUTD A` |
